@@ -4,6 +4,10 @@
 
 **AI-Driven Surveillance Drone using Agile Software Engineering** is a major project focused on the development of an intelligent unmanned aerial vehicle (UAV) for aerial surveillance. The project uses a hexacopter platform and follows an Agile Software Engineering approach.
 
+## Drone Look
+
+![AI-Driven Surveillance Drone Look](Img/IMG_20260905_130206.jpg)
+
 ## Project Diagram
 
 ![AI-Driven Surveillance Drone project diagram](Doc/AIDSDASE.png)
