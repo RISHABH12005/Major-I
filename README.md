@@ -6,7 +6,7 @@
 
 ## Drone Look
 
-![AI-Driven Surveillance Drone Look](Img/IMG_20260905_130206.jpg)
+![AI-Driven Surveillance Drone Look](Img/IMG_20261130_150100.jpg)
 
 ## Project Diagram
 
