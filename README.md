@@ -15,6 +15,8 @@
 ## Documentation
 
 - [Software Requirements Specification](Doc/SRS.pdf)
+- [Project Report](Doc/PR.pdf)
+- [Presentation](Doc/P3.pdf)
 
 ## License
 
